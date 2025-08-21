@@ -1,0 +1,23 @@
+/* Form */
+.formB6 {
+  margin: 20px;
+  width: 150px;
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.labelB6 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.buttonB6 {
+  margin-top: 10px;
+  padding: 5px 15px;
+  border: 1px solid rgb(103, 237, 103);
+  background-color: rgb(103, 237, 103);
+}
+.inputB6 {
+  margin: 0 10px;
+}
